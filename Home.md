@@ -1,7 +1,7 @@
 Welcome to the How-Social-media-influencers-can-drive-sales-for-your-business wiki!
 We’ve all heard stories about how much internet celebrities, or [Influencer](http://outreachbox.com/), make from posting about a company’s product or service on Instagram or Twitter. You can imagine how many businesses are paying for sponsored posts from influencers with millions of followers. With so much money flying around for influencer marketing, you may be asking yourself: is it worth it? While the hit-or-miss can be challenging with social media, I’ve used several different marketing tools and see influencer marketing campaigns as a better ROI. 
 
-# The Basics Of Social Media Influencer Marketing
+ The Basics Of Social Media Influencer Marketing
 
 [Influencers](http://outreachbox.com/) have existed in the marketing space for decades-long before social media companies began to dominate the conversation surrounding them. They range from popular actors in commercials to athletes promoting sports companies. Influencers serve an important role. People like to buy products from people who they like and trust. According to the study with Google research, 70% of teenagers on YouTube relate to YouTube creators over traditional celebrities, so it’s clear to me that social media influencer marketing is here to stay. Social media plays the best part in influencer marketing.
 
@@ -32,7 +32,7 @@ Think about[Influencer](http://outreachbox.com/) marketing in a similar way to h
 
 Your company should also make it a point to ask the influencers you’re considering for more detailed information about their metrics. You may even ask which brands the influencer has partnered with in the past and what they did for those companies.
 
-## The Challenges Of Influencer Marketing:-
+The Challenges Of Influencer Marketing:-
 
 Retail companies need to be careful about how they spend their precious dollars. Part of that caution understands the challenges you will encounter while you’re pursuing social media marketing campaigns.
 
@@ -42,7 +42,7 @@ Another challenge your company must be aware of is the danger of partnering with
 
 This information underscores why you need to carefully research partnering with any social media influencers. You don’t want to pay a high rate for a partnership that offers little real ROI. Your company should also be consistently measuring its results so it can quickly identify which influencer partnerships are worth maintaining.
 
-### The Real Value In Influencer Marketing:-
+ The Real Value In Influencer Marketing:-
 
 Your company may not be thinking about reviews when it decides to partner with social media[Influencers](http://outreachbox.com/). However, studies have shown their importance in customers’ decision-making processes. According to  research, “fully 82% of  adults worldwide say they at least sometimes read online customer ratings or reviews before purchasing  any items for the first time from  e-commerce sites.”
 
@@ -50,7 +50,7 @@ Your company should think about its influencer partnerships as high-profile revi
 
 This is where influencer relationships stand apart from other methods of advertising. It’s difficult to name another kind of marketing that offers a similar opportunity for your brand to earn a high-profile, highly-valuable positive review. When combined with the reach and engagement many influencers have, seeing the ROI on your influencer relationships becomes an easier thing to do.
 
-**### Finding Influencers Who Can Drive Sales:**-
+** Finding Influencers Who Can Drive Sales:**-
 
 When you’re ready to make important decisions about how to spend your marketing dollars, it’s best to listen to the data. The truth is that I’ve found many people trust other people more than they trust brands or marketers. They can talk about your company’s products in exciting, engaging ways that drive customers to your website. However, it’s simultaneously important to do your research before starting a partnership with an influencer. Make sure your company has considered an influencer’s niche, audience and engagement before making a contract with them.
 If you’ve done these and the influencer passes all of your tests, then you’ve found a highly valuable way to engage with a large pool of customers. Your business can earn positive reviews that mean more than the random reviews they read elsewhere.
