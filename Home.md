@@ -20,7 +20,7 @@ Once you’ve narrowed your options down, you can begin reaching out to the infl
 
 There are hundreds and hundreds of Facebook, Instagram, Twitter accounts with enough users to attract significant interest in your company. Narrowing your list down to one can be challenging. However, the availability of influencers also gives your business the right way about who it partners with.
 
-Think about[Influencer](http://outreachbox.com/) marketing in a similar way to how you would think about traditional ad placement. Ask yourself questions like:
+Think about [Influencer](http://outreachbox.com/) marketing in a similar way to how you would think about traditional ad placement. Ask yourself questions like:
 
 • What’s our potential ROI?
 
